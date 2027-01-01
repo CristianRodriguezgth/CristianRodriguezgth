@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hola, soy Cristian Rodríguez 👋
 
-<!--
-**CristianRodriguezgth/CristianRodriguezgth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CompTIA Security+ · Técnico en SMR · Estudiante de ASIR**
 
-Here are some ideas to get you started:
+Me dedico a aprender sistemas, redes y ciberseguridad de forma práctica: monto laboratorios, los aseguro, compruebo que funcionan y documento cada paso.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Prácticas
+
+| Práctica | Qué demuestra | Tecnologías |
+|---|---|---|
+| [Servidor Linux seguro](https://github.com/CristianRodriguezgth/servidor-linux-seguro) | Refuerzo de un servidor y bloqueo de un ataque simulado, con auditoría antes y después | Ubuntu Server, SSH, UFW, Fail2ban, Lynis |
+
+**Próxima práctica:** Windows Server con Active Directory
+
+## 🎓 Formación y certificaciones
+
+- **CompTIA Security+**
+- **ASIR**, Administración de Sistemas Informáticos en Red (primer curso, en progreso)
+- **SMR**, Sistemas Microinformáticos y Redes
+
+## 🎯 Qué busco
+
+Una oportunidad en sistemas, soporte técnico o ciberseguridad.
+
+## 📫 Contacto
+
+[LinkedIn](www.linkedin.com/in/cristian-rodriguez-gonzalez-8028952aa)
