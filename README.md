@@ -24,4 +24,4 @@ Una oportunidad en sistemas, soporte técnico o ciberseguridad.
 
 ## 📫 Contacto
 
-[LinkedIn](www.linkedin.com/in/cristian-rodriguez-gonzalez-8028952aa)
+[LinkedIn](https://www.linkedin.com/in/cristian-rodriguez-gonzalez-8028952aa)
