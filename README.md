@@ -9,8 +9,7 @@ Me dedico a aprender sistemas, redes y ciberseguridad de forma práctica: monto 
 | Práctica | Qué demuestra | Tecnologías |
 |---|---|---|
 | [Servidor Linux seguro](https://github.com/CristianRodriguezgth/servidor-linux-seguro) | Refuerzo de un servidor y bloqueo de un ataque simulado, con auditoría antes y después | Ubuntu Server, SSH, UFW, Fail2ban, Lynis |
-
-**Próxima práctica:** Windows Server con Active Directory
+| [Active Directory en Windows Server](https://github.com/CristianRodriguezgth/active-directory-windows-server) | Dominio de una empresa: usuarios, políticas de seguridad y un equipo unido, con pruebas | Windows Server 2025, AD DS, GPO, DNS, DHCP, PowerShell |
 
 ## 🎓 Formación y certificaciones
 
